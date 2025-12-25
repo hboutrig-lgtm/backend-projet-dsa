@@ -1,1 +1,1 @@
-web: gunicorn myproject.wsgi
+web: gunicorn projet_dsa.wsgi
