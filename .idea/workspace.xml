@@ -3,10 +3,6 @@
   <component name="ChangeListManager">
     <list default="true" id="35af9fff-7c35-487b-8366-107523b6a3c2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Procfile" beforeDir="false" afterPath="$PROJECT_DIR$/Procfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/projet_dsa/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/projet_dsa/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -169,7 +165,7 @@
       <workItem from="1766004421706" duration="5133000" />
       <workItem from="1766056553557" duration="288000" />
       <workItem from="1766352099955" duration="2937000" />
-      <workItem from="1766694833899" duration="2341000" />
+      <workItem from="1766694833899" duration="4287000" />
     </task>
     <servers />
   </component>
